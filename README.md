@@ -20,10 +20,10 @@ The XTC plugin and XDK version is managed in the Gradle version catalog at `grad
 
 ```toml
 [versions]
-xtc = "0.4.4-SNAPSHOT"
+xtc = "0.5.1-SNAPSHOT"
 ```
 
-You can use either release versions (e.g., `0.4.3`) or snapshot versions (e.g., `0.4.4-SNAPSHOT`).
+You can use either release versions (e.g., `0.5.0`) or snapshot versions (e.g., `0.5.1-SNAPSHOT`).
 
 ## Building and Running
 
@@ -73,13 +73,13 @@ Understanding how Gradle handles dependency updates is important, especially whe
 
 #### SNAPSHOT vs Release Versions
 
-**SNAPSHOT versions** (e.g., `0.4.4-SNAPSHOT`):
+**SNAPSHOT versions** (e.g., `0.5.1-SNAPSHOT`):
 - Treated as "changing" dependencies that can be updated at any time
 - Gradle automatically checks for updates from **remote** Maven repositories (like Maven Central Snapshots)
 - Default cache TTL: 24 hours for remote repositories
 - **Maven Local is an exception**: Gradle treats Maven Local as a local file cache and does NOT automatically refresh SNAPSHOTs from it
 
-**Release versions** (e.g., `0.4.3`):
+**Release versions** (e.g., `0.5.0`):
 - Treated as immutable - once resolved, Gradle assumes they never change
 - Cached indefinitely unless explicitly refreshed
 - Gradle will not check for updates unless forced with `--refresh-dependencies`
